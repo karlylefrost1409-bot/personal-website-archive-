@@ -472,8 +472,9 @@ header h1{
   align-items:center;
   justify-content:center;
   transform-origin:center;
-  opacity:0;
+  opacity:1;
   overflow:visible;
+  animation:paperUnfold 1.4s .5s ease both;
 }
 
 .paper-image{
@@ -483,8 +484,13 @@ header h1{
   object-fit:contain;
   filter:drop-shadow(2px 4px 7px rgba(0,0,0,.3));
   pointer-events:none;
+  opacity:1;
+  z-index:0;
 }
 
+.paper-text{
+  z-index:1;
+}
 /* TEXT IS INDEPENDENT OF PAPER IMAGE */
 
 .paper-text{
@@ -499,9 +505,10 @@ header h1{
   font-size:clamp(11px,1.2vw,15px);
   line-height:1.6;
   pointer-events:auto;
-  opacity:0;
-  margin:auto;
-  overflow-wrap:break-word;
+  opacity:1;
+margin:auto;
+overflow-wrap:break-word;
+animation:textReveal 1s 1.5s ease both;
 }
 
 .paper-text .fragment{
