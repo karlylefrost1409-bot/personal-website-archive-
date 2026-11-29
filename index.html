@@ -128,7 +128,15 @@ header h1{
   border:1px solid var(--gold);
   box-shadow:0 3px 10px rgba(44,30,18,.14);
 }
-
+.homepage-photo{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center;
+  border:1px solid var(--gold);
+  filter:sepia(.12);
+}
 .main-portrait-inner{
   height:100%;
   border:1px solid var(--line);
@@ -1078,10 +1086,11 @@ footer{
 <section class="intro">
 
   <div class="main-portrait">
-    <div class="main-portrait-inner">
-      A portrait will be placed here.<br><br>
-      A little space reserved for its owner.
-    </div>
+  <img
+    src="assets/images/my-portrait.jpg"
+    alt="Portrait"
+    class="homepage-photo"
+  >
   </div>
 
   <div class="intro-text">
