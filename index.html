@@ -28,7 +28,7 @@ button,a{font-family:inherit}
 button{cursor:pointer}
 
 .page{
-  width:min(1120px,94%);
+  width:min(1320px,94%);
   margin:auto;
   min-height:100vh;
   background:var(--paper);
@@ -44,13 +44,13 @@ button{cursor:pointer}
   position:fixed;
   top:0;
   bottom:0;
-  width:34px;
+  width:102px;
   pointer-events:none;
   z-index:20;
-  opacity:.65;
+  opacity:.92;
   background-image:url("assets/decorations/file_00000000ddbc81f4883ea3e871791a72.png");
   background-repeat:repeat-y;
-  background-size:34px auto;
+  background-size:102px auto;
   background-position:center top;
 }
 .lace-left{left:0}
@@ -259,7 +259,7 @@ header h1{
   justify-content:center;
   padding:20px;
 }
-.letter-modal.open{display:flex}
+  .letter-modal.open{display:flex}
 .letter-content{
   width:min(600px,95%);
   max-height:90vh;
@@ -321,8 +321,8 @@ header h1{
 }
 .locket-overlay.open{display:flex}
 .locket-stage{
-  width:min(750px,95vw);
-  max-height:90vh;
+  width:min(900px,96vw);
+  max-height:92vh;
   position:relative;
   display:flex;
   align-items:center;
@@ -345,9 +345,9 @@ header h1{
 */
 .locket-interior{
   position:absolute;
-  inset:18% 15% 12% 16%;
+  inset:14% 13% 9% 14%;
   display:grid;
-  grid-template-columns:.96fr 1.04fr;
+  grid-template-columns:1fr 1.12fr;
   gap:0;
   align-items:center;
   pointer-events:none;
@@ -361,15 +361,15 @@ header h1{
   overflow:hidden;
 }
 .locket-girl{
-  width:76%;
-  height:76%;
+  width:68%;
+  height:84%;
   object-fit:cover;
   object-position:center;
   border-radius:50%;
-  border:3px solid #b69a70;
+  border:2px solid #b69a70;
   box-shadow:0 2px 8px rgba(0,0,0,.35);
   filter:sepia(.18);
-  transform:translate(3%,1%);
+  transform:translate(0,0);
 }
 
 .locket-overlay.open .locket-girl{
@@ -378,8 +378,8 @@ header h1{
 
 /* PAPER */
 .paper-wrapper{
-  width:96%;
-  height:94%;
+  width:116%;
+  height:110%;
   position:relative;
   display:flex;
   align-items:center;
@@ -400,8 +400,8 @@ header h1{
 }
 .paper-text{
   position:relative;
-  width:90%;
-  max-height:94%;
+  width:78%;
+  max-height:86%;
   overflow:auto;
   color:#33291f;
   text-align:center;
@@ -498,7 +498,7 @@ header h1{
   color:var(--muted);
   font-size:11px;
   letter-spacing:1px;
-}
+  }
 
 /* CLOCK */
 .clock{
@@ -506,8 +506,8 @@ header h1{
   right:25px;
   bottom:18px;
   z-index:15;
-  width:96px;
-  height:96px;
+  width:288px;
+  height:288px;
   border-radius:50%;
   background:#eee1ca;
   border:2px solid #a58a68;
@@ -516,13 +516,13 @@ header h1{
 }
 .clock-face{
   position:absolute;
-  inset:6px;
+  inset:18px;
   border:1px solid #b9a184;
   border-radius:50%;
 }
 .clock-number{
   position:absolute;
-  font-size:9px;
+  font-size:27px;
   transform:translate(-50%,-50%);
 }
 .clock-hand{
@@ -532,12 +532,12 @@ header h1{
   transform-origin:bottom center;
   border-radius:2px;
 }
-.hour-hand{width:2px;height:23px;background:#5e4935}
-.minute-hand{width:1.5px;height:31px;background:#80694d}
+.hour-hand{width:6px;height:69px;background:#5e4935}
+.minute-hand{width:4.5px;height:93px;background:#80694d}
 .clock-center{
   position:absolute;
-  width:5px;
-  height:5px;
+  width:15px;
+  height:15px;
   background:#5e4935;
   border-radius:50%;
   left:50%;
@@ -617,7 +617,7 @@ footer{
   /* MOBILE */
 @media(max-width:750px){
   .page{padding:45px 18px 65px;width:96%}
-  .lace{width:20px;background-size:20px auto;opacity:.45}
+  .lace{width:60px;background-size:60px auto;opacity:.85}
   .intro{
     grid-template-columns:1fr;
     gap:25px;
@@ -641,20 +641,20 @@ footer{
   .locket-stage{width:95vw}
   .paper-text{font-size:10px;padding:4%}
   .clock{
-    width:70px;
-    height:70px;
+    width:210px;
+    height:210px;
     right:10px;
     bottom:10px;
   }
-  .clock-face{inset:4px}
-  .hour-hand{height:17px}
-  .minute-hand{height:23px}
-  .clock-number{font-size:7px}
+  .clock-face{inset:14px}
+  .hour-hand{height:51px}
+  .minute-hand{height:69px}
+  .clock-number{font-size:21px}
   .nav-links a{padding:8px 10px;font-size:11px}
-  .locket-interior{inset:18% 14% 12% 15%;gap:0}
-  .locket-girl{width:76%;height:76%}
-  .paper-wrapper{width:100%;height:100%}
-  .paper-text{width:94%}
+  .locket-interior{inset:14% 13% 9% 14%;gap:0}
+  .locket-girl{width:68%;height:84%}
+  .paper-wrapper{width:116%;height:110%}
+  .paper-text{width:78%;font-size:clamp(9px,2.3vw,13px)}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{
@@ -758,7 +758,7 @@ footer{
 
     <p>
       A collection of things I find beautiful, interesting,
-      meaningful, or simply worth keeping.
+            meaningful, or simply worth keeping.
       Books and ideas, photographs and paintings,
       music and fragments of life.
     </p>
